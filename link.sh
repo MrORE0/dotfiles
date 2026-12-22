@@ -29,9 +29,7 @@ link tmux/resurrect-delete.sh  "$HOME/.tmux/resurrect-delete.sh"
 link git/gitconfig             "$HOME/.gitconfig"
 link git/ignore                "$HOME/.config/git/ignore"
 link ssh/config                "$HOME/.ssh/config"
-link ghostty/config.ghostty    "$HOME/.config/ghostty/config.ghostty"
+# Ghostty on macOS reads its config from Application Support (it wins over ~/.config) and
+# finds named themes in ~/.config/ghostty/themes.
+link ghostty/config.ghostty    "$HOME/Library/Application Support/com.mitchellh.ghostty/config.ghostty"
 link ghostty/themes            "$HOME/.config/ghostty/themes"
-
-# iTerm2 reads its preferences from this repo
-defaults write com.googlecode.iterm2 PrefsCustomFolder -string "$DOTFILES/iterm2"
-defaults write com.googlecode.iterm2 LoadPrefsFromCustomFolder -bool true

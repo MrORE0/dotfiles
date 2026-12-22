@@ -1,4 +1,4 @@
-tap "homebrew/services"
+tap "hashicorp/tap"
 tap "jostasik/tap"
 tap "mongodb/brew"
 # Shell extension to jump to frequently used directories
@@ -33,24 +33,14 @@ brew "go"
 brew "gopls"
 # Graph visualization software from AT&T and Bell Labs
 brew "graphviz"
-# Kubernetes package manager
-brew "helm"
-# Scanning your k8s clusters, diagnosing, and triaging issues in simple English
-brew "k8sgpt"
-# Run local Kubernetes cluster in Docker
-brew "kind"
 # Statically typed programming language for the JVM
 brew "kotlin"
-# Kubernetes command-line interface
-brew "kubernetes-cli"
 # Next-gen compiler infrastructure
 brew "llvm"
 # Utility for directing compilation
 brew "make"
 # Java-based project management
 brew "maven"
-# Run a Kubernetes cluster locally
-brew "minikube"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
 # Open-source, cross-platform JavaScript runtime environment
@@ -72,10 +62,6 @@ brew "pnpm"
 # Python version management
 brew "pyenv"
 # Interpreted, interactive, object-oriented programming language
-brew "python@3.11"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.13"
-# Interpreted, interactive, object-oriented programming language
 brew "python@3.14"
 # Tools for and transforming and inspecting PDF files
 brew "qpdf"
@@ -84,7 +70,7 @@ brew "qt"
 # Platform-independent Qt API for storing passwords securely
 brew "qtkeychain"
 # Tool to build, change, and version infrastructure
-brew "terraform"
+brew "hashicorp/tap/terraform"
 # Terminal multiplexer
 brew "tmux"
 # Display directories as trees (with optional color/HTML output)
@@ -113,12 +99,10 @@ cask "gcloud-cli"
 cask "ghostty"
 # Utility to hide menu bar items
 cask "hiddenbar"
-# Terminal emulator as alternative to Apple's Terminal app
-cask "iterm2"
 # Menu bar calendar
 cask "itsycal"
-# Reverse proxy, secure introspectable tunnels to localhost
-cask "ngrok"
+# Launcher, replaces Spotlight
+cask "raycast"
 # Move and resize windows using keyboard shortcuts or snap areas
 cask "rectangle"
 # Wine wrapper built with SwiftUI
