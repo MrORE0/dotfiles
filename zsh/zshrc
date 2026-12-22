@@ -12,6 +12,9 @@ export PATH="/Applications/Firefox Developer Edition.app/Contents/MacOS:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 
 # Autocomplete
+# zsh-autocomplete records recent dirs here; zsh does not create the folder
+mkdir -p "${XDG_DATA_HOME:-$HOME/.local/share}/zsh"
+
 source $BREW_PREFIX/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh
 
 [ -f $BREW_PREFIX/etc/profile.d/autojump.sh ] && . $BREW_PREFIX/etc/profile.d/autojump.sh
