@@ -1,8 +1,21 @@
 font-family = "JetBrainsMono Nerd Font"
 font-size = 23
 
-# Follow macOS light/dark appearance (themes live in ghostty/themes)
-theme = light:light,dark:dark
+# Catppuccin Mocha (themes live in ghostty/themes)
+theme = catppuccin-mocha
+
+# No extra padding around the grid
+window-padding-x = 0
+window-padding-y = 0
+window-padding-balance = false
+
+# Snap window size to whole cells so no leftover pixels show under the nvim statusline
+window-step-resize = true
+
+# Fullscreen: stretch rows a hair so the grid fills the screen height (no gap under the nvim statusline).
+# Tuned for this MacBook's fullscreen: 3.2% = 30 rows flush; ~3.3%+ drops to 29 rows with a gap.
+adjust-cell-height = 3.2%
+
 bold-is-bright = true
 
 # Cursor: non-blinking block
